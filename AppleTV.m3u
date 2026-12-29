@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ERT News" group-title="希腊语 · Ελληνικά",ERT News
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+#EXTINF:-1 tvg-name="ERT Cosmos (ERT World)" group-title="希腊语 · Ελληνικά",ERT Cosmos (ERT World)
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 tvg-name="ΣΚΑΪ" group-title="希腊语 · Ελληνικά",ΣΚΑΪ
+https://skai-live.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 tvg-name="Alpha TV" group-title="希腊语 · Ελληνικά",Alpha TV
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="La 1" group-title="西班牙语 · Español",La 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:-1 tvg-name="Canal 24 Horas" group-title="西班牙语 · Español",Canal 24 Horas
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-name="BBC News" group-title="英语 · English",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
+#EXTINF:-1 tvg-name="Bloomberg" group-title="英语 · English",Bloomberg
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-name="Al Jazeera English" group-title="英语 · English",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-name="民视无线台" group-title="台语／华语",民视无线台
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
