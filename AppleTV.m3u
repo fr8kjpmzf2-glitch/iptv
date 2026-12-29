@@ -19,3 +19,7 @@ https://www.bloomberg.com/media-manifest/streams/us.m3u8
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-name="民视无线台" group-title="台语／华语",民视无线台
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+#EXTINF:-1 tvg-name="民视第一台" group-title="台语／华语",民视第一台
+https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-name="民视台湾台" group-title="台语／华语",民视台湾台
+https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
