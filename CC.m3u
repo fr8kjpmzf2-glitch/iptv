@@ -1,0 +1,19 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/fr8kjpmzf2-glitch/iptv/main/guide.xml"
+#EXTINF:-1 tvg-id="La1.es" tvg-chno="5" tvg-name="La 1 [CC]" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="西班牙语 · Español",La 1 [CC]
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:-1 tvg-id="24Horas.es" tvg-chno="7" tvg-name="Canal 24 Horas [CC]" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="西班牙语 · Español",Canal 24 Horas [CC]
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-id="CBSNews247.us" tvg-chno="16" tvg-name="CBS News 24/7 [CC]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="英语 · 美国",CBS News 24/7 [CC]
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-chno="17" tvg-name="NBC News NOW [CC]" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="英语 · 美国",NBC News NOW [CC]
+https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us" tvg-chno="18" tvg-name="LiveNOW from FOX [CC]" tvg-logo="https://i.imgur.com/1JnyzHv.png" group-title="英语 · 美国",LiveNOW from FOX [CC]
+https://amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv/playlist/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us" tvg-chno="19" tvg-name="FOX Weather [CC]" tvg-logo="https://lh3.googleusercontent.com/_MLPVWviF17NG-_Wrd0M-nCTeBMBmimUp21LMqSfayg0UGbxQw8NQtk2R8pI3FAVHwdAcs67_5_hXQ" group-title="英语 · 美国",FOX Weather [CC]
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-chno="20" tvg-name="ABC News Live [CC]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="英语 · 美国",ABC News Live [CC]
+https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-chno="21" tvg-name="CNN Headlines [CC]" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="英语 · 美国",CNN Headlines [CC]
+https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-chno="22" tvg-name="Bloomberg US [CC]" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="英语 · 美国",Bloomberg US [CC]
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
