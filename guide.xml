@@ -1,7 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="AppleTV guide / EPGShare / FreeEPG / epg.pw">
+<tv generator-info-name="AppleTV guide / EPGShare / FreeEPG / epg.pw / mjh.nz">
   <channel id="24Horas.es">
     <display-name>24Horas.es</display-name>
+  </channel>
+  <channel id="ABCNewsLive.us">
+    <display-name>ABCNewsLive.us</display-name>
   </channel>
   <channel id="AlphaTV.gr">
     <display-name>AlphaTV.gr</display-name>
@@ -14,6 +17,9 @@
   </channel>
   <channel id="CBSNews247.us">
     <display-name>CBSNews247.us</display-name>
+  </channel>
+  <channel id="CNNHeadlines.us">
+    <display-name>CNNHeadlines.us</display-name>
   </channel>
   <channel id="Canal22Nacional.mx">
     <display-name>Canal22Nacional.mx</display-name>
@@ -42,8 +48,14 @@
   <channel id="FTVTaiwan.tw">
     <display-name>FTVTaiwan.tw</display-name>
   </channel>
+  <channel id="FoxWeather.us">
+    <display-name>FoxWeather.us</display-name>
+  </channel>
   <channel id="La1.es">
     <display-name>La1.es</display-name>
+  </channel>
+  <channel id="LiveNOWfromFOX.us">
+    <display-name>LiveNOWfromFOX.us</display-name>
   </channel>
   <channel id="MilenioTelevision.mx">
     <display-name>MilenioTelevision.mx</display-name>
@@ -335,6 +347,78 @@
   </programme>
   <programme channel="24Horas.es" start="20270101230500 +0000" stop="20270102000500 +0000">
     <title>Reportaje informe semanal 24H</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230080000 +0000" stop="20261230083000 +0000">
+    <title>ABC World News Now</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230083000 +0000" stop="20261230090000 +0000">
+    <title>ABC World News Now</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230090000 +0000" stop="20261230093000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230093000 +0000" stop="20261230100000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230100000 +0000" stop="20261230103000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230103000 +0000" stop="20261230110000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230110000 +0000" stop="20261230113000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230113000 +0000" stop="20261230120000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230120000 +0000" stop="20261230123000 +0000">
+    <title>Good Morning America First Look</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230123000 +0000" stop="20261230130000 +0000">
+    <title>Start Here</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230130000 +0000" stop="20261230143000 +0000">
+    <title>ABC News Live First</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230143000 +0000" stop="20261230150000 +0000">
+    <title>ABC News Live First</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230150000 +0000" stop="20261230153000 +0000">
+    <title>ABC News Live First</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230153000 +0000" stop="20261230160000 +0000">
+    <title>ABC News Live First</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230160000 +0000" stop="20261230163000 +0000">
+    <title>ABC News Live First</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230163000 +0000" stop="20261230170000 +0000">
+    <title>ABC News Live First</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230170000 +0000" stop="20261230183000 +0000">
+    <title>ABC News Live</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230183000 +0000" stop="20261230190000 +0000">
+    <title>ABC News Live</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230190000 +0000" stop="20261230193000 +0000">
+    <title>ABC News Live</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230193000 +0000" stop="20261230200000 +0000">
+    <title>ABC News Live</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230200000 +0000" stop="20261230203000 +0000">
+    <title>ABC News Live</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230203000 +0000" stop="20261230210000 +0000">
+    <title>ABC News Live</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261230210000 +0000" stop="20261231000000 +0000">
+    <title>ABC News Live Reports</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261231000000 +0000" stop="20261231013000 +0000">
+    <title>ABCNL Prime With Linsey Davis</title>
   </programme>
   <programme channel="AlphaTV.gr" start="20261230044500 +0000" stop="20261230051500 +0000">
     <title>Σπίτι Είναι...</title>
@@ -1226,6 +1310,57 @@
   </programme>
   <programme channel="CBSNews247.us" start="20270102050000 +0000" stop="20270102060000 +0000">
     <title>48 Hours</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230080000 +0000" stop="20261230090000 +0000">
+    <title>Headlines from CNN</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230090000 +0000" stop="20261230100000 +0000">
+    <title>Headlines from CNN</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230100000 +0000" stop="20261230110000 +0000">
+    <title>Headlines from CNN</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230110000 +0000" stop="20261230120000 +0000">
+    <title>Headlines from CNN</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230120000 +0000" stop="20261230130000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230130000 +0000" stop="20261230140000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230140000 +0000" stop="20261230150000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230150000 +0000" stop="20261230160000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230160000 +0000" stop="20261230170000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230170000 +0000" stop="20261230180000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230180000 +0000" stop="20261230190000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230190000 +0000" stop="20261230200000 +0000">
+    <title>CNN Headline Express</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230200000 +0000" stop="20261230210000 +0000">
+    <title>American Pulse: 2026</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230210000 +0000" stop="20261230220000 +0000">
+    <title>Amazing Pulse: Little Wonders</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230220000 +0000" stop="20261230230000 +0000">
+    <title>American Pulse: Everyday Heroes</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261230230000 +0000" stop="20261231000000 +0000">
+    <title>American Pulse: 2026</title>
+  </programme>
+  <programme channel="CNNHeadlines.us" start="20261231000000 +0000" stop="20261231010000 +0000">
+    <title>Amazing Pulse: Little Wonders</title>
   </programme>
   <programme channel="Canal22Nacional.mx" start="20261230040000 +0000" stop="20261230053000 +0000">
     <title>Festival Cervantino</title>
@@ -3641,6 +3776,66 @@ En Vivo</title>
   <programme channel="FTVTaiwan.tw" start="20270104103000 +0000" stop="20270104110000 +0000">
     <title>客家歷史共下來讀</title>
   </programme>
+  <programme channel="FoxWeather.us" start="20261230020000 +0000" stop="20261230080000 +0000">
+    <title>Fox Weather @ Night</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261230080000 +0000" stop="20261230100000 +0000">
+    <title>Fox Weather @ Night</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261230100000 +0000" stop="20261230130000 +0000">
+    <title>FOX Weather First: Fox Weather First</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261230130000 +0000" stop="20261230170000 +0000">
+    <title>Weather Command</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261230170000 +0000" stop="20261230200000 +0000">
+    <title>America's Weather Center</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261230200000 +0000" stop="20261230230000 +0000">
+    <title>FOX Weather Now</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261230230000 +0000" stop="20261231020000 +0000">
+    <title>FOX Weather Live</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261231020000 +0000" stop="20261231080000 +0000">
+    <title>Fox Weather @ Night</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261231080000 +0000" stop="20261231100000 +0000">
+    <title>Fox Weather @ Night</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261231100000 +0000" stop="20261231130000 +0000">
+    <title>FOX Weather First</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261231130000 +0000" stop="20261231170000 +0000">
+    <title>Weather Command</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261231170000 +0000" stop="20261231210000 +0000">
+    <title>FOX Weather Now</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20261231210000 +0000" stop="20270101010000 +0000">
+    <title>FOX Weather Live</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101010000 +0000" stop="20270101020000 +0000">
+    <title>Weather Uncovered</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101020000 +0000" stop="20270101023000 +0000">
+    <title>Fox Weather Fun</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101023000 +0000" stop="20270101030000 +0000">
+    <title>Winter Storm HQ: The Science of Snow</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101030000 +0000" stop="20270101040000 +0000">
+    <title>Fox Weather Ski House: Win Your Winter</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101040000 +0000" stop="20270101050000 +0000">
+    <title>Weather Uncovered</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101050000 +0000" stop="20270101053000 +0000">
+    <title>Fox Weather Fun</title>
+  </programme>
+  <programme channel="FoxWeather.us" start="20270101053000 +0000" stop="20270101060000 +0000">
+    <title>Winter Storm HQ: The Science of Snow</title>
+  </programme>
   <programme channel="La1.es" start="20261230005500 +0000" stop="20261230050000 +0000">
     <title>Noticias 24H</title>
   </programme>
@@ -3802,6 +3997,48 @@ En Vivo</title>
   </programme>
   <programme channel="La1.es" start="20270101210000 +0000" stop="20270101220000 +0000">
     <title>Cuánta guerra</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261230030000 +0000" stop="20261230070000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261230070000 +0000" stop="20261230110000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261230110000 +0000" stop="20261230150000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261230150000 +0000" stop="20261230190000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261230190000 +0000" stop="20261230230000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261230230000 +0000" stop="20261231030000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231030000 +0000" stop="20261231070000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231070000 +0000" stop="20261231100000 +0000">
+    <title>LiveNOW from FOX</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231100000 +0000" stop="20261231110000 +0000">
+    <title>New Years NOW 2027</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231110000 +0000" stop="20261231150000 +0000">
+    <title>New Years NOW 2027</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231150000 +0000" stop="20261231190000 +0000">
+    <title>New Years NOW 2027</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231190000 +0000" stop="20261231230000 +0000">
+    <title>New Years NOW 2027</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20261231230000 +0000" stop="20270101030000 +0000">
+    <title>New Years NOW 2027</title>
+  </programme>
+  <programme channel="LiveNOWfromFOX.us" start="20270101030000 +0000" stop="20270101070000 +0000">
+    <title>New Years NOW 2027</title>
   </programme>
   <programme channel="MilenioTelevision.mx" start="20261230044500 +0000" stop="20261230050000 +0000">
     <title>Bote Pronto con Carlos Puig</title>
@@ -6256,9 +6493,6 @@ En Vivo</title>
   </programme>
   <programme channel="ThairathTV.th" start="20270101163000 +0000" stop="20270101163500 +0000">
     <title>หั่นราคา ท้าช็อป</title>
-  </programme>
-  <programme channel="WorkpointTV.th" start="20261230040000 +0000" stop="20261230045000 +0000">
-    <title>โต๊ะหนูแหม่ม รีรัน</title>
   </programme>
   <programme channel="WorkpointTV.th" start="20261230045000 +0000" stop="20261230060000 +0000">
     <title>ซูเปอร์ 100 รีรัน</title>
