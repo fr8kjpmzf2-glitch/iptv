@@ -1,0 +1,31 @@
+name: Check HLS streams
+on:
+  schedule:
+    - cron: '43 3,15 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['monitor.py', 'fallbacks.json', '.github/workflows/streams.yml']
+permissions:
+  contents: write
+concurrency: check-streams
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 test_monitor.py && python3 monitor.py
+      - name: Publish report and verified fallback changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- STATUS.md health.json AppleTV.m3u
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record HLS and caption checks'
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
