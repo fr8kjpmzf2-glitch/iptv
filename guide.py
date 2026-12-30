@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 sources = {
  'GR': {'ΕΡΤ.NEWS.HD.gr':'ERTNews.gr','ERT.COSMOS.gr':'ERTCosmos.gr','ΣΚΑΪ.ΗD.gr':'SkaiTV.gr','ALPHA.HD.gr':'AlphaTV.gr'},
- 'ES': {'La.1.es':'La1.es','Canal.24.horas.es':'24Horas.es'},
+ 'ES': {'La.1.es':'La1.es','La.2.es':'La2.es','Canal.24.horas.es':'24Horas.es'},
  'MX': {'Canal.11.de.México.mx':'CanalOnce.mx','Canal.22.de.México.mx':'Canal22Nacional.mx','Canal.Milenio.TV.mx':'MilenioTelevision.mx'},
  'AR': {'Canal.Señal.Colombia.ar':'SenalColombia.co','Canal.13.de.Argentina.(El.Trece).ar':'ElTrece.ar'},
  'CO': {'NTN24.co':'NTN24.co'},
@@ -14,7 +14,7 @@ sources = {
  'SamsungTVPlus.xml': {'USBA300024TN':'LiveNOWfromFOX.us','USBD700003L7':'FoxWeather.us'},
  'PlutoTV.xml': {'5421f71da6af422839419cb3':'CNNHeadlines.us','6508be683a0d700008c534e4':'ABCNewsLive.us'},
  'US2': {'CBS.News.National.Stream.us2':'CBSNews247.us','Bloomberg.Business.Television.us2':'BloombergTV.us'},
- 'freeth': {'ONE.th':'One31.th','TNN24.th':'TNN16.th','TRATH.th':'ThairathTV.th','WORKPOINT.th':'WorkpointTV.th','AMARIN.th':'AmarinTV.th'},
+ 'freeth': {'ONE.th':'One31.th','3HD.th':'3HD.th','7HD.th':'Channel7.th','TV5.th':'Channel5.th','TNN24.th':'TNN16.th','TRATH.th':'ThairathTV.th','WORKPOINT.th':'WorkpointTV.th','AMARIN.th':'AmarinTV.th'},
  'freear': {'Canal26.ar':'Canal26.ar'},
  'TW': {'456503':'FTV.tw','456642':'FTVOne.tw','456643':'FTVTaiwan.tw'},
 }
