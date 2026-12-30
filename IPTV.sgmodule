@@ -1,0 +1,22 @@
+#!name=IPTV Regional Routes
+#!desc=Exact streaming hosts only. Requires matching server remarks. Disable to restore base rules.
+
+[Rule]
+DOMAIN,ert-ucdn.broadpeak-aas.com,🇬🇷 A0057 希腊
+DOMAIN,skai-live.siliconweb.com,🇬🇷 A0057 希腊
+DOMAIN,alphatvlive2.siliconweb.com,🇬🇷 A0057 希腊
+DOMAIN,rtvelivestream.rtve.es,🇪🇸 A0059 西班牙
+DOMAIN,hrtv.118138.xyz,🇨🇳 A0019 台湾
+DOMAIN,test-pull-livetv.hismarttv.com,🇨🇳 A0019 台湾
+DOMAIN,cdn-live.dltv.ac.th,🇹🇭 A0024 泰国
+DOMAIN,thaipbs-live.cdn.byteark.com,🇹🇭 A0024 泰国
+DOMAIN,mcothd-streaming-edge-cdn.mcot.net,🇹🇭 A0024 泰国
+DOMAIN,cdn-edge.iiptvcdn.com,🇹🇭 A0024 泰国
+DOMAIN,live-us1.thaimomo.com,🇹🇭 A0024 泰国
+DOMAIN,cbsn-us-vtt.cbsnstream.cbsnews.com,🇺🇸 A0017 美国
+DOMAIN,d1si3n1st4nkgb.cloudfront.net,🇺🇸 A0017 美国
+DOMAIN,sseu-xumoent-nbcnn-usyjr.fast.nbcuni.com,🇺🇸 A0017 美国
+DOMAIN,amg00488-foxdigital-livenowbyfox-lgus-y0a81.amagi.tv,🇺🇸 A0017 美国
+DOMAIN,247wlive.foxweather.com,🇺🇸 A0017 美国
+DOMAIN,abcnews-livestreams.akamaized.net,🇺🇸 A0017 美国
+DOMAIN,liveproduseast.akamaized.net,🇺🇸 A0017 美国
