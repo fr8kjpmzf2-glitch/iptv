@@ -3,6 +3,9 @@
   <channel id="24Horas.es">
     <display-name>24Horas.es</display-name>
   </channel>
+  <channel id="3HD.th">
+    <display-name>3HD.th</display-name>
+  </channel>
   <channel id="ABCNewsLive.us">
     <display-name>ABCNewsLive.us</display-name>
   </channel>
@@ -30,6 +33,12 @@
   <channel id="CanalOnce.mx">
     <display-name>CanalOnce.mx</display-name>
   </channel>
+  <channel id="Channel5.th">
+    <display-name>Channel5.th</display-name>
+  </channel>
+  <channel id="Channel7.th">
+    <display-name>Channel7.th</display-name>
+  </channel>
   <channel id="ERTCosmos.gr">
     <display-name>ERTCosmos.gr</display-name>
   </channel>
@@ -53,6 +62,9 @@
   </channel>
   <channel id="La1.es">
     <display-name>La1.es</display-name>
+  </channel>
+  <channel id="La2.es">
+    <display-name>La2.es</display-name>
   </channel>
   <channel id="LiveNOWfromFOX.us">
     <display-name>LiveNOWfromFOX.us</display-name>
@@ -84,15 +96,6 @@
   <channel id="WorkpointTV.th">
     <display-name>WorkpointTV.th</display-name>
   </channel>
-  <programme channel="24Horas.es" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme channel="24Horas.es" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title>Telediario Internacional</title>
-  </programme>
-  <programme channel="24Horas.es" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title>Telediario Internacional</title>
-  </programme>
   <programme channel="24Horas.es" start="20261230060000 +0000" stop="20261230073000 +0000">
     <title>Telediario Matinal</title>
   </programme>
@@ -348,23 +351,464 @@
   <programme channel="24Horas.es" start="20270101230500 +0000" stop="20270102000500 +0000">
     <title>Reportaje informe semanal 24H</title>
   </programme>
-  <programme channel="ABCNewsLive.us" start="20261230080000 +0000" stop="20261230083000 +0000">
-    <title>ABC World News Now</title>
+  <programme channel="3HD.th" start="20261230071000 +0000" stop="20261230073000 +0000">
+    <title>รุ่นใหญ่วัยเซียน</title>
   </programme>
-  <programme channel="ABCNewsLive.us" start="20261230083000 +0000" stop="20261230090000 +0000">
-    <title>ABC World News Now</title>
+  <programme channel="3HD.th" start="20261230073000 +0000" stop="20261230080000 +0000">
+    <title>ข่าว 3 สี</title>
   </programme>
-  <programme channel="ABCNewsLive.us" start="20261230090000 +0000" stop="20261230093000 +0000">
-    <title>Good Morning America First Look</title>
+  <programme channel="3HD.th" start="20261230080000 +0000" stop="20261230081000 +0000">
+    <title>3 ตามติดข่าว</title>
   </programme>
-  <programme channel="ABCNewsLive.us" start="20261230093000 +0000" stop="20261230100000 +0000">
-    <title>Good Morning America First Look</title>
+  <programme channel="3HD.th" start="20261230081000 +0000" stop="20261230093000 +0000">
+    <title>ละคร รักประกาศิต / Happy Shopping / ละคร</title>
   </programme>
-  <programme channel="ABCNewsLive.us" start="20261230100000 +0000" stop="20261230103000 +0000">
-    <title>Good Morning America First Look</title>
+  <programme channel="3HD.th" start="20261230093000 +0000" stop="20261230105900 +0000">
+    <title>เรื่องเด่นเย็นนี้</title>
   </programme>
-  <programme channel="ABCNewsLive.us" start="20261230103000 +0000" stop="20261230110000 +0000">
-    <title>Good Morning America First Look</title>
+  <programme channel="3HD.th" start="20261230105900 +0000" stop="20261230110000 +0000">
+    <title>อิงลิช ออน ทัวร์</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230110000 +0000" stop="20261230120000 +0000">
+    <title>ละคร ชุมแพ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230120000 +0000" stop="20261230130000 +0000">
+    <title>ละคร ร้อยเล่ห์มารยา</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230130000 +0000" stop="20261230131500 +0000">
+    <title>ข่าวนอกลู่</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230131500 +0000" stop="20261230132500 +0000">
+    <title>ข่าวในพระราชสำนัก</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230132500 +0000" stop="20261230133000 +0000">
+    <title>สีสันบันเทิง</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230133000 +0000" stop="20261230144500 +0000">
+    <title>ละคร เพียงชายคนนี้ไม่ใช่ผู้วิเศษ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230144500 +0000" stop="20261230153000 +0000">
+    <title>ข่าว 3 มิติ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230153000 +0000" stop="20261230163000 +0000">
+    <title>แชนเนลทรีซีรีส์ หมี่เยี่ย จอมนางเหนือมัง</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230163000 +0000" stop="20261230165700 +0000">
+    <title>Hotshot ช็อตเด็ดคนดัง</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230165700 +0000" stop="20261230170000 +0000">
+    <title>ของฝากนักกอล์ฟ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230170000 +0000" stop="20261230184000 +0000">
+    <title>ภ.จีน มังกรหยก (The Legend of The Condor</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230184000 +0000" stop="20261230204000 +0000">
+    <title>(AD/CC) ละครสะท้อนชีวิต ชุด รักข้ามเส้น</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230204000 +0000" stop="20261230215000 +0000">
+    <title>ย้อนเวลาหาละคร พ่อปลาไหล</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230215000 +0000" stop="20261230215500 +0000">
+    <title>ตะวันส่องธรรม</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230215500 +0000" stop="20261230222000 +0000">
+    <title>ขันข่าวเช้าตรู่</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230222000 +0000" stop="20261230223000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230223000 +0000" stop="20261230230000 +0000">
+    <title>เรื่องเล่าหน้าหนึ่ง</title>
+  </programme>
+  <programme channel="3HD.th" start="20261230230000 +0000" stop="20261231012000 +0000">
+    <title>เรื่องเล่าเช้านี้</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231012000 +0000" stop="20261231012500 +0000">
+    <title>เพื่อนคู่คิด</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231012500 +0000" stop="20261231015000 +0000">
+    <title>ผู้หญิงยกกำลังเเจ๋ว</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231015000 +0000" stop="20261231015500 +0000">
+    <title>อร่อยเลิศกับคุณหรีด</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231015500 +0000" stop="20261231020500 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231020500 +0000" stop="20261231022500 +0000">
+    <title>รุ่นใหญ่วัยเซียน รีรัน</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231022500 +0000" stop="20261231041000 +0000">
+    <title>ละครดังข้ามเวลา เจ้าบ้านเจ้าเรือน / Happ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231041000 +0000" stop="20261231052500 +0000">
+    <title>เที่ยงวันทันเหตุการณ์</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231052500 +0000" stop="20261231062500 +0000">
+    <title>โหนกระแส</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231062500 +0000" stop="20261231063000 +0000">
+    <title>บางกอกกระซิบ โว้ว</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231063000 +0000" stop="20261231070000 +0000">
+    <title>ครัวคุณต๋อย</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231070000 +0000" stop="20261231071000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231071000 +0000" stop="20261231073500 +0000">
+    <title>ตุ้มโฮม</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231073500 +0000" stop="20261231080500 +0000">
+    <title>ข่าว 3 สี</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231080500 +0000" stop="20261231081500 +0000">
+    <title>3 ตามติดข่าว</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231081500 +0000" stop="20261231093000 +0000">
+    <title>ละคร รักประกาศิต / Happy Shopping / ละคร</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231093000 +0000" stop="20261231105900 +0000">
+    <title>เรื่องเด่นเย็นนี้</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231105900 +0000" stop="20261231110000 +0000">
+    <title>อิงลิช ออน ทัวร์</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231110000 +0000" stop="20261231114500 +0000">
+    <title>ละคร ชุมแพ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231114500 +0000" stop="20261231124500 +0000">
+    <title>ละคร ร้อยเล่ห์มารยา</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231124500 +0000" stop="20261231130000 +0000">
+    <title>ข่าวนอกลู่</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231130000 +0000" stop="20261231131500 +0000">
+    <title>พระบาทสมเด็จพระเจ้าอยู่หัวฯ พระราชทานพร</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231131500 +0000" stop="20261231132500 +0000">
+    <title>ข่าวในพระราชสำนัก</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231132500 +0000" stop="20261231133000 +0000">
+    <title>สีสันบันเทิง</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231133000 +0000" stop="20261231144500 +0000">
+    <title>ละคร เพียงชายคนนี้ไม่ใช่ผู้วิเศษ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231144500 +0000" stop="20261231150000 +0000">
+    <title>Breaking News</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231150000 +0000" stop="20261231170000 +0000">
+    <title>ถ่ายทอดสดงาน centralwOrld Bangkok Countd</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231170000 +0000" stop="20261231173000 +0000">
+    <title>ถ่ายทอดสดงาน centralwOrld Bangkok Countd</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231173000 +0000" stop="20261231175700 +0000">
+    <title>เทปคำอวยพรปีใหม่นายกรัฐมนตรี</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231175700 +0000" stop="20261231180000 +0000">
+    <title>ของฝากนักกอล์ฟ</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231180000 +0000" stop="20261231184000 +0000">
+    <title>ภ.จีน มังกรหยก (The Legend of The Condor</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231184000 +0000" stop="20261231204000 +0000">
+    <title>(AD/CC) ละครสะท้อนชีวิต ชุด รักข้ามเส้น</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231204000 +0000" stop="20261231215000 +0000">
+    <title>ย้อนเวลาหาละคร พ่อปลาไหล</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231215000 +0000" stop="20261231215500 +0000">
+    <title>ตะวันส่องธรรม</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231215500 +0000" stop="20261231222000 +0000">
+    <title>ขันข่าวเช้าตรู่</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231222000 +0000" stop="20261231223000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231223000 +0000" stop="20261231230000 +0000">
+    <title>เรื่องเล่าหน้าหนึ่ง</title>
+  </programme>
+  <programme channel="3HD.th" start="20261231230000 +0000" stop="20270101012000 +0000">
+    <title>เรื่องเล่าเช้านี้</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101012000 +0000" stop="20270101012500 +0000">
+    <title>เพื่อนคู่คิด</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101012500 +0000" stop="20270101015000 +0000">
+    <title>ผู้หญิงเเจ๋ว</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101015000 +0000" stop="20270101015500 +0000">
+    <title>อร่อยเลิศกับคุณหรีด</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101015500 +0000" stop="20270101020500 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101020500 +0000" stop="20270101022500 +0000">
+    <title>รุ่นใหญ่วัยเซียน รีรัน</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101022500 +0000" stop="20270101041000 +0000">
+    <title>ละครดังข้ามเวลา เจ้าบ้านเจ้าเรือน / Happ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101041000 +0000" stop="20270101052300 +0000">
+    <title>เที่ยงวันทันเหตุการณ์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101052300 +0000" stop="20270101052500 +0000">
+    <title>สถานีรักโลก 360 องศา</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101052500 +0000" stop="20270101062500 +0000">
+    <title>โหนกระแส</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101062500 +0000" stop="20270101063000 +0000">
+    <title>บางกอกกระซิบ โว้ว</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101063000 +0000" stop="20270101064000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101064000 +0000" stop="20270101070500 +0000">
+    <title>ตุ้มโฮม</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101070500 +0000" stop="20270101073500 +0000">
+    <title>ข่าว 3 สี</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101073500 +0000" stop="20270101074500 +0000">
+    <title>3 ตามติดข่าว</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101074500 +0000" stop="20270101093000 +0000">
+    <title>ละคร รักประกาศิต / Happy Shopping / ละคร</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101093000 +0000" stop="20270101105900 +0000">
+    <title>เรื่องเด่นเย็นนี้</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101105900 +0000" stop="20270101110000 +0000">
+    <title>อิงลิช ออน ทัวร์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101110000 +0000" stop="20270101120000 +0000">
+    <title>ละคร ชุมแพ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101120000 +0000" stop="20270101130000 +0000">
+    <title>ละคร ร้อยเล่ห์มารยา</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101130000 +0000" stop="20270101131500 +0000">
+    <title>ข่าวนอกลู่</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101131500 +0000" stop="20270101132500 +0000">
+    <title>ข่าวในพระราชสำนัก</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101132500 +0000" stop="20270101133000 +0000">
+    <title>สีสันบันเทิง</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101133000 +0000" stop="20270101144500 +0000">
+    <title>ละคร ดาวเคียงเดือน (ตอนจบ)</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101144500 +0000" stop="20270101153000 +0000">
+    <title>ข่าว 3 มิติ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101153000 +0000" stop="20270101163000 +0000">
+    <title>ภ.จีน เปาบุ้นจิ้น ปริศนาภาพวาด ตอนที่ 4</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101163000 +0000" stop="20270101170000 +0000">
+    <title>เซย์ไฮ!</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101170000 +0000" stop="20270101170700 +0000">
+    <title>เซย์ไฮ!</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101170700 +0000" stop="20270101171000 +0000">
+    <title>ของฝากนักกอล์ฟ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101171000 +0000" stop="20270101184000 +0000">
+    <title>ภ.จีน มังกรหยก (The Legend of The Condor</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101184000 +0000" stop="20270101204000 +0000">
+    <title>(AD/CC) ละครสะท้อนชีวิต ชุด รักข้ามเส้น</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101204000 +0000" stop="20270101212500 +0000">
+    <title>ย้อนเวลาหาละคร พ่อปลาไหล</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101212500 +0000" stop="20270101213000 +0000">
+    <title>ตะวันส่องธรรม</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101213000 +0000" stop="20270101215500 +0000">
+    <title>Digital Thailand</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101215500 +0000" stop="20270101222000 +0000">
+    <title>ชีวิต ชีวา</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101222000 +0000" stop="20270101225500 +0000">
+    <title>ขันข่าวเช้าตรู่ เสาร์ อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270101225500 +0000" stop="20270102001500 +0000">
+    <title>ภ.เกาหลี ตรวจใจเธอ เผลอใจรัก (Doctors)</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102001500 +0000" stop="20270102002500 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102002500 +0000" stop="20270102005000 +0000">
+    <title>ตามก้องไป Journey</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102005000 +0000" stop="20270102011500 +0000">
+    <title>Happy Life กับคุณหรีด</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102011500 +0000" stop="20270102014500 +0000">
+    <title>เปรี้ยวปาก</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102014500 +0000" stop="20270102015500 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102015500 +0000" stop="20270102031500 +0000">
+    <title>ละครฮิต เสาร์-อาทิตย์ เพลิงพรางเทียน / H</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102031500 +0000" stop="20270102051500 +0000">
+    <title>เรื่องเล่าเสาร์ - อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102051500 +0000" stop="20270102071500 +0000">
+    <title>ศึกจ้าวมวยไทย</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102071500 +0000" stop="20270102072000 +0000">
+    <title>สารคดี กล่าวขานตำนานไทย ตอน แมงสี่หูห้าต</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102072000 +0000" stop="20270102075000 +0000">
+    <title>เทค มี เอาท์ ไทยแลนด์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102075000 +0000" stop="20270102082000 +0000">
+    <title>Love Roulette Reality</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102082000 +0000" stop="20270102085000 +0000">
+    <title>เผือกร้อนตอนบ่าย รุมกินโต๊ะ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102085000 +0000" stop="20270102090000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102090000 +0000" stop="20270102100000 +0000">
+    <title>ละคร นารีริษยา</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102100000 +0000" stop="20270102112000 +0000">
+    <title>เรื่องเด่นเย็นนี้ เสาร์ อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102112000 +0000" stop="20270102125000 +0000">
+    <title>รู้หน้า ไม่รู้ใคร</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102125000 +0000" stop="20270102130500 +0000">
+    <title>ข่าวนอกลู่ เสาร์-อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102130500 +0000" stop="20270102131500 +0000">
+    <title>ข่าวในพระราชสำนัก</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102131500 +0000" stop="20270102132500 +0000">
+    <title>สีสันบันเทิง</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102132500 +0000" stop="20270102144000 +0000">
+    <title>ละคร กรงดอกสร้อย (ตอนแรก)</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102144000 +0000" stop="20270102152500 +0000">
+    <title>ข่าว 3 มิติ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102152500 +0000" stop="20270102162200 +0000">
+    <title>ซีรีส์ ฮักนะ My Boss</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102162200 +0000" stop="20270102162500 +0000">
+    <title>ของฝากนักกอล์ฟ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102162500 +0000" stop="20270102170000 +0000">
+    <title>แชนแนลทรี มูฟวีส์ “เจาะเหลี่ยมกระโหลก Ca</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102170000 +0000" stop="20270102183500 +0000">
+    <title>แชนแนลทรี มูฟวีส์ “เจาะเหลี่ยมกระโหลก Ca</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102183500 +0000" stop="20270102203500 +0000">
+    <title>(AD/CC) ละครสะท้อนชีวิต ชุด รักข้ามเส้น</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102203500 +0000" stop="20270102212500 +0000">
+    <title>ย้อนเวลาหาละคร พ่อปลาไหล</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102212500 +0000" stop="20270102213000 +0000">
+    <title>ตะวันส่องธรรม</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102213000 +0000" stop="20270102215500 +0000">
+    <title>ระเบียงบุญ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102215500 +0000" stop="20270102221900 +0000">
+    <title>เที่ยวละไม ไทยแลนด์เวิลด์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102221900 +0000" stop="20270102222000 +0000">
+    <title>กรมสรรพากร : เพื่อคนไทย</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102222000 +0000" stop="20270102225500 +0000">
+    <title>ขันข่าวเช้าตรู่ เสาร์ อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270102225500 +0000" stop="20270103001000 +0000">
+    <title>ภ.เกาหลี ตรวจใจเธอ เผลอใจรัก (Doctors)</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103001000 +0000" stop="20270103002000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103002000 +0000" stop="20270103005000 +0000">
+    <title>โหนกระแสแต่เช้า</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103005000 +0000" stop="20270103011500 +0000">
+    <title>ลิ้นติดดาว Around the World</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103011500 +0000" stop="20270103014500 +0000">
+    <title>อลหม่านจานใหม่ (เด็ด)</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103014500 +0000" stop="20270103015500 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103015500 +0000" stop="20270103031500 +0000">
+    <title>ละครฮิต เสาร์-อาทิตย์ เพลิงพรางเทียน / H</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103031500 +0000" stop="20270103051500 +0000">
+    <title>เรื่องเล่าเสาร์ - อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103051500 +0000" stop="20270103061500 +0000">
+    <title>ไฮไลท์ ศึก 12 ราศี</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103061500 +0000" stop="20270103064500 +0000">
+    <title>ตลาดสดพระราม ๔</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103064500 +0000" stop="20270103073000 +0000">
+    <title>ตีท้ายครัว</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103073000 +0000" stop="20270103080000 +0000">
+    <title>Happy Weekend</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103080000 +0000" stop="20270103085000 +0000">
+    <title>ละคร รักประกาศิต</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103085000 +0000" stop="20270103090000 +0000">
+    <title>Happy Shopping</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103090000 +0000" stop="20270103100000 +0000">
+    <title>ละคร นารีริษยา</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103100000 +0000" stop="20270103112000 +0000">
+    <title>เรื่องเด่นเย็นนี้ เสาร์ อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103112000 +0000" stop="20270103125000 +0000">
+    <title>ละคร ชุมแพ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103125000 +0000" stop="20270103130500 +0000">
+    <title>ข่าวนอกลู่ เสาร์-อาทิตย์</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103130500 +0000" stop="20270103131500 +0000">
+    <title>ข่าวในพระราชสำนัก</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103131500 +0000" stop="20270103132500 +0000">
+    <title>สีสันบันเทิง</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103132500 +0000" stop="20270103144000 +0000">
+    <title>ละคร กรงดอกสร้อย</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103144000 +0000" stop="20270103152500 +0000">
+    <title>ข่าว 3 มิติ</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103152500 +0000" stop="20270103161000 +0000">
+    <title>เรื่องจริงผ่านจอ The Series</title>
+  </programme>
+  <programme channel="3HD.th" start="20270103161000 +0000" stop="20270103165500 +0000">
+    <title>ซีรีส์ ใจซ่อนรัก (ตอนแรก)</title>
   </programme>
   <programme channel="ABCNewsLive.us" start="20261230110000 +0000" stop="20261230113000 +0000">
     <title>Good Morning America First Look</title>
@@ -420,11 +864,14 @@
   <programme channel="ABCNewsLive.us" start="20261231000000 +0000" stop="20261231013000 +0000">
     <title>ABCNL Prime With Linsey Davis</title>
   </programme>
-  <programme channel="AlphaTV.gr" start="20261230044500 +0000" stop="20261230051500 +0000">
-    <title>Σπίτι Είναι...</title>
+  <programme channel="ABCNewsLive.us" start="20261231013000 +0000" stop="20261231020000 +0000">
+    <title>Collapse: The Forgotten Mines Under America</title>
   </programme>
-  <programme channel="AlphaTV.gr" start="20261230051500 +0000" stop="20261230054500 +0000">
-    <title>Σπίτι Είναι...</title>
+  <programme channel="ABCNewsLive.us" start="20261231020000 +0000" stop="20261231030000 +0000">
+    <title>ABCNL Prime With Linsey Davis</title>
+  </programme>
+  <programme channel="ABCNewsLive.us" start="20261231030000 +0000" stop="20261231033000 +0000">
+    <title>ABC World News Tonight With David Muir</title>
   </programme>
   <programme channel="AlphaTV.gr" start="20261230054500 +0000" stop="20261230080000 +0000">
     <title>Happy Day στον Alpha</title>
@@ -593,18 +1040,6 @@
   </programme>
   <programme channel="AlphaTV.gr" start="20270101134500 +0000" stop="20270101144500 +0000">
     <title>Υπαστυνόμος Ρεξ</title>
-  </programme>
-  <programme channel="AmarinTV.th" start="20261230040000 +0000" stop="20261230062500 +0000">
-    <title>ข่าวเที่ยงอมรินทร์</title>
-  </programme>
-  <programme channel="AmarinTV.th" start="20261230062500 +0000" stop="20261230063200 +0000">
-    <title>โปรดี นาทีทอง</title>
-  </programme>
-  <programme channel="AmarinTV.th" start="20261230063200 +0000" stop="20261230070000 +0000">
-    <title>APOP Today</title>
-  </programme>
-  <programme channel="AmarinTV.th" start="20261230070000 +0000" stop="20261230071000 +0000">
-    <title>ดีลดีไดเร็ค</title>
   </programme>
   <programme channel="AmarinTV.th" start="20261230071000 +0000" stop="20261230082000 +0000">
     <title>ซุป'ตาร์ พาตะลุย รีรัน</title>
@@ -782,21 +1217,6 @@
   </programme>
   <programme channel="AmarinTV.th" start="20261231150000 +0000" stop="20261231152500 +0000">
     <title>ทุบโต๊ะข่าว X'Clusive</title>
-  </programme>
-  <programme channel="BloombergTV.us" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title>The Deal With Alex Rodriguez and Jason Kelly</title>
-  </programme>
-  <programme channel="BloombergTV.us" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergTV.us" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergTV.us" start="20261230060000 +0000" stop="20261230063000 +0000">
-    <title>Bloomberg Primer</title>
-  </programme>
-  <programme channel="BloombergTV.us" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title>Bloomberg Primer</title>
   </programme>
   <programme channel="BloombergTV.us" start="20261230070000 +0000" stop="20261230073000 +0000">
     <title>Bloomberg Primer</title>
@@ -1059,18 +1479,6 @@
   <programme channel="BloombergTV.us" start="20270102053000 +0000" stop="20270102060000 +0000">
     <title>Paid Programming</title>
   </programme>
-  <programme channel="CBSNews247.us" start="20261230040000 +0000" stop="20261230050000 +0000">
-    <title>48 Hours</title>
-  </programme>
-  <programme channel="CBSNews247.us" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title>CBS Evening News</title>
-  </programme>
-  <programme channel="CBSNews247.us" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title>CBS Evening News</title>
-  </programme>
-  <programme channel="CBSNews247.us" start="20261230060000 +0000" stop="20261230070000 +0000">
-    <title>CBS News Roundup</title>
-  </programme>
   <programme channel="CBSNews247.us" start="20261230070000 +0000" stop="20261230073000 +0000">
     <title>CBS Evening News</title>
   </programme>
@@ -1311,15 +1719,6 @@
   <programme channel="CBSNews247.us" start="20270102050000 +0000" stop="20270102060000 +0000">
     <title>48 Hours</title>
   </programme>
-  <programme channel="CNNHeadlines.us" start="20261230080000 +0000" stop="20261230090000 +0000">
-    <title>Headlines from CNN</title>
-  </programme>
-  <programme channel="CNNHeadlines.us" start="20261230090000 +0000" stop="20261230100000 +0000">
-    <title>Headlines from CNN</title>
-  </programme>
-  <programme channel="CNNHeadlines.us" start="20261230100000 +0000" stop="20261230110000 +0000">
-    <title>Headlines from CNN</title>
-  </programme>
   <programme channel="CNNHeadlines.us" start="20261230110000 +0000" stop="20261230120000 +0000">
     <title>Headlines from CNN</title>
   </programme>
@@ -1362,15 +1761,14 @@
   <programme channel="CNNHeadlines.us" start="20261231000000 +0000" stop="20261231010000 +0000">
     <title>Amazing Pulse: Little Wonders</title>
   </programme>
-  <programme channel="Canal22Nacional.mx" start="20261230040000 +0000" stop="20261230053000 +0000">
-    <title>Festival Cervantino</title>
+  <programme channel="CNNHeadlines.us" start="20261231010000 +0000" stop="20261231020000 +0000">
+    <title>American Pulse: Everyday Heroes</title>
   </programme>
-  <programme channel="Canal22Nacional.mx" start="20261230053000 +0000" stop="20261230063000 +0000">
-    <title>Shorts México</title>
+  <programme channel="CNNHeadlines.us" start="20261231020000 +0000" stop="20261231030000 +0000">
+    <title>American Pulse: 2026</title>
   </programme>
-  <programme channel="Canal22Nacional.mx" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title>Culturas Veintidós
-En Vivo</title>
+  <programme channel="CNNHeadlines.us" start="20261231030000 +0000" stop="20261231040000 +0000">
+    <title>Amazing Pulse: Little Wonders</title>
   </programme>
   <programme channel="Canal22Nacional.mx" start="20261230070000 +0000" stop="20261230073000 +0000">
     <title>Tratos y retratos</title>
@@ -1519,12 +1917,6 @@ En Vivo</title>
   </programme>
   <programme channel="Canal22Nacional.mx" start="20270102044500 +0000" stop="20270102060000 +0000">
     <title>Maiden Orchestra The 666</title>
-  </programme>
-  <programme channel="Canal26.ar" start="20261230040000 +0000" stop="20261230060000 +0000">
-    <title>26 Extra</title>
-  </programme>
-  <programme channel="Canal26.ar" start="20261230060000 +0000" stop="20261230070000 +0000">
-    <title>Resumen internacional</title>
   </programme>
   <programme channel="Canal26.ar" start="20261230070000 +0000" stop="20261230090000 +0000">
     <title>AM Noticias</title>
@@ -1733,14 +2125,11 @@ En Vivo</title>
   <programme channel="Canal26.ar" start="20270104090000 +0000" stop="20270104110000 +0000">
     <title>El pulso</title>
   </programme>
-  <programme channel="CanalOnce.mx" start="20261230040000 +0000" stop="20261230060000 +0000">
-    <title>Bodas de oro</title>
+  <programme channel="Canal26.ar" start="20270104110000 +0000" stop="20270104130000 +0000">
+    <title>8 AM</title>
   </programme>
-  <programme channel="CanalOnce.mx" start="20261230060000 +0000" stop="20261230060200 +0000">
-    <title>Himno Nacional</title>
-  </programme>
-  <programme channel="CanalOnce.mx" start="20261230060200 +0000" stop="20261230070000 +0000">
-    <title>Sin muros</title>
+  <programme channel="Canal26.ar" start="20270104130000 +0000" stop="20270104150000 +0000">
+    <title>26 News</title>
   </programme>
   <programme channel="CanalOnce.mx" start="20261230070000 +0000" stop="20261230080000 +0000">
     <title>Mañanera 360</title>
@@ -2036,6 +2425,471 @@ En Vivo</title>
   <programme channel="CanalOnce.mx" start="20270102054500 +0000" stop="20270102060000 +0000">
     <title>#Calle 11</title>
   </programme>
+  <programme channel="Channel5.th" start="20261230065800 +0000" stop="20261230073000 +0000">
+    <title>Slam</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230073000 +0000" stop="20261230080100 +0000">
+    <title>Le Telejournal de Radio-Canada</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230080100 +0000" stop="20261230082900 +0000">
+    <title>Louis et la Faune Urbaine</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230082900 +0000" stop="20261230090000 +0000">
+    <title>Magazine</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230090000 +0000" stop="20261230090600 +0000">
+    <title>Bestioles En Questions</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230090600 +0000" stop="20261230091700 +0000">
+    <title>LES MINUS</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230091700 +0000" stop="20261230092300 +0000">
+    <title>Dessine Les Animaux Avec Koumi</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230092300 +0000" stop="20261230093600 +0000">
+    <title>GBASSMAN</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230093600 +0000" stop="20261230094800 +0000">
+    <title>Partie de Campagne</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230094800 +0000" stop="20261230100100 +0000">
+    <title>Partie de Campagne</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230100100 +0000" stop="20261230110000 +0000">
+    <title>Tout Le Monde Veut Prendre</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230110000 +0000" stop="20261230113000 +0000">
+    <title>Un si Grand SoleilUN SI GRAND SOLEIL</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230113000 +0000" stop="20261230123000 +0000">
+    <title>DANS LES COULISSES</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230123000 +0000" stop="20261230130200 +0000">
+    <title>Le Journal de France</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230130200 +0000" stop="20261230145900 +0000">
+    <title>L'AMOUR CHEZ LES AUTRES</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230145900 +0000" stop="20261230172000 +0000">
+    <title>L'ANNEAU</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230172000 +0000" stop="20261230190000 +0000">
+    <title>L'art Du Crime</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230190000 +0000" stop="20261230192600 +0000">
+    <title>64' Actu</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230192600 +0000" stop="20261230195000 +0000">
+    <title>64' Debat</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230195000 +0000" stop="20261230195900 +0000">
+    <title>L' Invite</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230195900 +0000" stop="20261230210000 +0000">
+    <title>LA GARDE SUISSE - L'HONNEUR EN ARMURE</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230210000 +0000" stop="20261230213000 +0000">
+    <title>Le Journal de la RTBF</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230213000 +0000" stop="20261230215300 +0000">
+    <title>Un si Grand Soleil</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230215300 +0000" stop="20261230220000 +0000">
+    <title>Vestiaires</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230220000 +0000" stop="20261230223000 +0000">
+    <title>Magazine</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230223000 +0000" stop="20261230230000 +0000">
+    <title>Le Journal Afrique</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230230000 +0000" stop="20261230233000 +0000">
+    <title>L'actu</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230233000 +0000" stop="20261230235700 +0000">
+    <title>Le Journal de la RTS</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261230235700 +0000" stop="20261231000000 +0000">
+    <title>HIRO'A TUMU - PATRIMOINE</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231000000 +0000" stop="20261231003000 +0000">
+    <title>Le Journal de France</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231003000 +0000" stop="20261231005700 +0000">
+    <title>64' Actu</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231005700 +0000" stop="20261231012000 +0000">
+    <title>64' Debat</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231012000 +0000" stop="20261231012900 +0000">
+    <title>L' Invite</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231012900 +0000" stop="20261231023900 +0000">
+    <title>C Dans L'air</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231023900 +0000" stop="20261231030700 +0000">
+    <title>Magazine</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231030700 +0000" stop="20261231033100 +0000">
+    <title>Un si Grand SoleilUN SI GRAND SOLEIL</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231033100 +0000" stop="20261231040000 +0000">
+    <title>Une Brique dans Le Ventre</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231040000 +0000" stop="20261231043000 +0000">
+    <title>Curieux Begin</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231043000 +0000" stop="20261231045800 +0000">
+    <title>Chroniques D'en Haut</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231045800 +0000" stop="20261231052900 +0000">
+    <title>6H Info</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231052900 +0000" stop="20261231054800 +0000">
+    <title>Telematin</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231054800 +0000" stop="20261231055000 +0000">
+    <title>HIRO'A TUMU - PATRIMOINE</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231055000 +0000" stop="20261231061200 +0000">
+    <title>Telematin</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231061200 +0000" stop="20261231063000 +0000">
+    <title>Chicenvf</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231063000 +0000" stop="20261231065800 +0000">
+    <title>Curieux Begin</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231065800 +0000" stop="20261231073000 +0000">
+    <title>Slam</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231073000 +0000" stop="20261231075900 +0000">
+    <title>Le Telejournal de Radio-Canada</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231075900 +0000" stop="20261231083000 +0000">
+    <title>Une Brique dans Le Ventre</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231083000 +0000" stop="20261231090000 +0000">
+    <title>Magazine</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231090000 +0000" stop="20261231090600 +0000">
+    <title>Bestioles En Questions</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231090600 +0000" stop="20261231091700 +0000">
+    <title>LES MINUS</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231091700 +0000" stop="20261231092300 +0000">
+    <title>Dessine Les Animaux Avec Koumi</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231092300 +0000" stop="20261231093500 +0000">
+    <title>GBASSMAN</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231093500 +0000" stop="20261231094700 +0000">
+    <title>Partie de Campagne</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231094700 +0000" stop="20261231100100 +0000">
+    <title>Partie de Campagne</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231100100 +0000" stop="20261231110000 +0000">
+    <title>Tout Le Monde Veut Prendre</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231110000 +0000" stop="20261231112900 +0000">
+    <title>Un si Grand SoleilUN SI GRAND SOLEIL</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231112900 +0000" stop="20261231123000 +0000">
+    <title>DANS LES COULISSES</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231123000 +0000" stop="20261231130000 +0000">
+    <title>Le Journal de France</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231130000 +0000" stop="20261231141900 +0000">
+    <title>Hibernatus</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231141900 +0000" stop="20261231145000 +0000">
+    <title>NIQUE TON PERE</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231145000 +0000" stop="20261231162500 +0000">
+    <title>LE GRAND RENDEZ-VOUS DE LA FEDERATION WA</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231162500 +0000" stop="20261231174000 +0000">
+    <title>LES CAMERAS CACHEES DE LUX - L'EMPLOYE D</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231174000 +0000" stop="20261231190000 +0000">
+    <title>Oscar</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231190000 +0000" stop="20261231192600 +0000">
+    <title>64' Actu</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231192600 +0000" stop="20261231195000 +0000">
+    <title>64' Debat</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231195000 +0000" stop="20261231195900 +0000">
+    <title>L' Invite</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231195900 +0000" stop="20261231234800 +0000">
+    <title>La Grande Soiree du 31</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231234800 +0000" stop="20261231235700 +0000">
+    <title>Vestiaires</title>
+  </programme>
+  <programme channel="Channel5.th" start="20261231235700 +0000" stop="20270101000000 +0000">
+    <title>HIRO'A TUMU - PATRIMOINE</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101000000 +0000" stop="20270101003000 +0000">
+    <title>Le Journal de France</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101003000 +0000" stop="20270101005700 +0000">
+    <title>64' Actu</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101005700 +0000" stop="20270101012000 +0000">
+    <title>64' Debat</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101012000 +0000" stop="20270101013000 +0000">
+    <title>L' Invite</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101013000 +0000" stop="20270101023900 +0000">
+    <title>C Dans L'air</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101023900 +0000" stop="20270101030700 +0000">
+    <title>Magazine</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101030700 +0000" stop="20270101033000 +0000">
+    <title>Un si Grand SoleilUN SI GRAND SOLEIL</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101033000 +0000" stop="20270101040000 +0000">
+    <title>En Vadrouille</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101040000 +0000" stop="20270101043000 +0000">
+    <title>L' Epicerie</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101043000 +0000" stop="20270101045800 +0000">
+    <title>Chateau !</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101045800 +0000" stop="20270101052900 +0000">
+    <title>6H Info</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101052900 +0000" stop="20270101054800 +0000">
+    <title>Telematin</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101054800 +0000" stop="20270101055000 +0000">
+    <title>HIRO'A TUMU - PATRIMOINE</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101055000 +0000" stop="20270101061200 +0000">
+    <title>Telematin</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101061200 +0000" stop="20270101063000 +0000">
+    <title>Chicenvf</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101063000 +0000" stop="20270101065800 +0000">
+    <title>L' Epicerie</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101065800 +0000" stop="20270101073000 +0000">
+    <title>Slam</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101073000 +0000" stop="20270101080000 +0000">
+    <title>Le Telejournal de Radio-Canada</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101080000 +0000" stop="20270101083000 +0000">
+    <title>En Vadrouille</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101083000 +0000" stop="20270101090000 +0000">
+    <title>Ligue 1 Mcdonald's - Avant-Matchs</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101090000 +0000" stop="20270101090600 +0000">
+    <title>Bestioles En Questions</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101090600 +0000" stop="20270101091700 +0000">
+    <title>LES MINUS</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101091700 +0000" stop="20270101092300 +0000">
+    <title>Dessine Les Animaux Avec Koumi</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101092300 +0000" stop="20270101093600 +0000">
+    <title>GBASSMAN</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101093600 +0000" stop="20270101094600 +0000">
+    <title>OKI</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101094600 +0000" stop="20270101100100 +0000">
+    <title>OKI</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101100100 +0000" stop="20270101110000 +0000">
+    <title>Tout Le Monde Veut Prendre</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101110000 +0000" stop="20270101113100 +0000">
+    <title>Un si Grand SoleilUN SI GRAND SOLEIL</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101113100 +0000" stop="20270101123000 +0000">
+    <title>Le Grand Menage des Fetes !</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101123000 +0000" stop="20270101130100 +0000">
+    <title>Le Journal de France</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101130100 +0000" stop="20270101144900 +0000">
+    <title>DES AIRS DE FETE 2026</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101144900 +0000" stop="20270101170000 +0000">
+    <title>Prodiges 2</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101170000 +0000" stop="20270101183700 +0000">
+    <title>LES TRESORS DES FAVORITES DES ROIS DE FR</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101183700 +0000" stop="20270101190000 +0000">
+    <title>LES RENCONTRES DE 20H30</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101190000 +0000" stop="20270101192600 +0000">
+    <title>64' Actu</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101192600 +0000" stop="20270101195000 +0000">
+    <title>Allons-Y Franco !</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101195000 +0000" stop="20270101200000 +0000">
+    <title>L' Invite</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101200000 +0000" stop="20270101210000 +0000">
+    <title>Le Grand Menage des Fetes !</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101210000 +0000" stop="20270101213100 +0000">
+    <title>Le Journal de la RTBF</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101213100 +0000" stop="20270101215300 +0000">
+    <title>Un si Grand Soleil</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101215300 +0000" stop="20270101220100 +0000">
+    <title>Vestiaires</title>
+  </programme>
+  <programme channel="Channel5.th" start="20270101220100 +0000" stop="20270101223000 +0000">
+    <title>Magazine</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230070500 +0000" stop="20261230085500 +0000">
+    <title>สุดรัก สุดดวงใจ (Rerun) (ตอนแรก)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230085500 +0000" stop="20261230100000 +0000">
+    <title>ข่าวเย็นประเด็นร้อน</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230100000 +0000" stop="20261230110000 +0000">
+    <title>มีเรื่องต้องคุย</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230110000 +0000" stop="20261230110300 +0000">
+    <title>สารคดีทศมราชัน</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230110300 +0000" stop="20261230125000 +0000">
+    <title>เพลงรักผาปืนแตก (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230125000 +0000" stop="20261230132500 +0000">
+    <title>ข่าวภาคค่ำ</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230132500 +0000" stop="20261230133400 +0000">
+    <title>เส้นทางบันเทิง</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230133400 +0000" stop="20261230152000 +0000">
+    <title>นายฮ้อยทมิฬ (Rerun) (ตอนแรก)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230152000 +0000" stop="20261230152500 +0000">
+    <title>ชิดจอรอดู</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230152500 +0000" stop="20261230155500 +0000">
+    <title>ประเด็นเด็ด 7 สี</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230155500 +0000" stop="20261230162500 +0000">
+    <title>Walk In (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230162500 +0000" stop="20261230165500 +0000">
+    <title>Motor Channel</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230165500 +0000" stop="20261230170000 +0000">
+    <title>One Lumpinee Heroes</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230170000 +0000" stop="20261230172500 +0000">
+    <title>One Lumpinee Heroes</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230172500 +0000" stop="20261230182500 +0000">
+    <title>มีเรื่องต้องคุย (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230182500 +0000" stop="20261230194000 +0000">
+    <title>สุภาพบุรุษลูกผู้ชาย (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230194000 +0000" stop="20261230201000 +0000">
+    <title>Walk In (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230201000 +0000" stop="20261230204000 +0000">
+    <title>Walk In (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230204000 +0000" stop="20261230213000 +0000">
+    <title>ไทยรักษ์สุขภาพ</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230213000 +0000" stop="20261230223000 +0000">
+    <title>จ้อข่าวเช้า</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261230223000 +0000" stop="20261231000000 +0000">
+    <title>เช้านี้...ที่หมอชิต</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231000000 +0000" stop="20261231010000 +0000">
+    <title>สนามข่าว 7 สี</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231010000 +0000" stop="20261231010300 +0000">
+    <title>สารคดีทศมราชัน</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231010300 +0000" stop="20261231013000 +0000">
+    <title>สนามข่าว 7 สี</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231013000 +0000" stop="20261231014500 +0000">
+    <title>สนามข่าวกีฬา</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231014500 +0000" stop="20261231014600 +0000">
+    <title>พรุ่งนี้...วันพระ</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231014600 +0000" stop="20261231034800 +0000">
+    <title>เล่ห์รักบุษบา (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231034800 +0000" stop="20261231035000 +0000">
+    <title>สารคดีทศมราชัน</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231035000 +0000" stop="20261231052500 +0000">
+    <title>ห้องข่าวภาคเที่ยง</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231052500 +0000" stop="20261231054000 +0000">
+    <title>รับจบ</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231054000 +0000" stop="20261231061000 +0000">
+    <title>เที่ยงบันเทิง ทอล์ก</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231061000 +0000" stop="20261231061100 +0000">
+    <title>พรุ่งนี้...วันพระ</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231061100 +0000" stop="20261231071000 +0000">
+    <title>ชุมทางดาวทอง</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231071000 +0000" stop="20261231072000 +0000">
+    <title>ข่าวเด็ด 7 สี</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231072000 +0000" stop="20261231085500 +0000">
+    <title>สุดรัก สุดดวงใจ (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231085500 +0000" stop="20261231100000 +0000">
+    <title>ข่าวเย็นประเด็นร้อน</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231100000 +0000" stop="20261231110000 +0000">
+    <title>มีเรื่องต้องคุย</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231110000 +0000" stop="20261231110300 +0000">
+    <title>สารคดีทศมราชัน</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231110300 +0000" stop="20261231125000 +0000">
+    <title>เพลงรักผาปืนแตก (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231125000 +0000" stop="20261231132500 +0000">
+    <title>ข่าวภาคค่ำ</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231132500 +0000" stop="20261231133400 +0000">
+    <title>เส้นทางบันเทิง</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231133400 +0000" stop="20261231152000 +0000">
+    <title>นายฮ้อยทมิฬ (Rerun)</title>
+  </programme>
+  <programme channel="Channel7.th" start="20261231152000 +0000" stop="20261231160000 +0000">
+    <title>7HD ข้ามปีด้วยธรรม</title>
+  </programme>
   <programme channel="ERTCosmos.gr" start="20261230040000 +0000" stop="20261230120000 +0000">
     <title>ERT COSMOS</title>
   </programme>
@@ -2059,9 +2913,6 @@ En Vivo</title>
   </programme>
   <programme channel="ERTCosmos.gr" start="20270101120000 +0000" stop="20270101200000 +0000">
     <title>ERT COSMOS</title>
-  </programme>
-  <programme channel="ERTNews.gr" start="20261230030000 +0000" stop="20261230070000 +0000">
-    <title>Συνδέσεις</title>
   </programme>
   <programme channel="ERTNews.gr" start="20261230070000 +0000" stop="20261230075500 +0000">
     <title>Ειδήσεις - Αθλητικά - Καιρός</title>
@@ -2362,18 +3213,6 @@ En Vivo</title>
   </programme>
   <programme channel="ElTrece.ar" start="20270103040000 +0000" stop="20270103113000 +0000">
     <title>Fuera del aire</title>
-  </programme>
-  <programme channel="FTV.tw" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title>元氣加油站</title>
-  </programme>
-  <programme channel="FTV.tw" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title>美鳳有約</title>
-  </programme>
-  <programme channel="FTV.tw" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title>消費高手</title>
-  </programme>
-  <programme channel="FTV.tw" start="20261230060000 +0000" stop="20261230070000 +0000">
-    <title>民視六點晨間新聞</title>
   </programme>
   <programme channel="FTV.tw" start="20261230070000 +0000" stop="20261230080000 +0000">
     <title>民視七點晨間新聞</title>
@@ -2870,20 +3709,20 @@ En Vivo</title>
   <programme channel="FTV.tw" start="20270104103000 +0000" stop="20270104110000 +0000">
     <title>消費高手</title>
   </programme>
-  <programme channel="FTVOne.tw" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title>消費高手</title>
-  </programme>
-  <programme channel="FTVOne.tw" start="20261230050000 +0000" stop="20261230053000 +0000">
+  <programme channel="FTV.tw" start="20270104110000 +0000" stop="20270104113000 +0000">
     <title>元氣加油站</title>
   </programme>
-  <programme channel="FTVOne.tw" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title>真命天子</title>
+  <programme channel="FTV.tw" start="20270104113000 +0000" stop="20270104120000 +0000">
+    <title>消費高手</title>
   </programme>
-  <programme channel="FTVOne.tw" start="20261230060000 +0000" stop="20261230063000 +0000">
-    <title>真命天子</title>
+  <programme channel="FTV.tw" start="20270104120000 +0000" stop="20270104123000 +0000">
+    <title>民視無線午間新聞</title>
   </programme>
-  <programme channel="FTVOne.tw" start="20261230063000 +0000" stop="20261230070000 +0000">
+  <programme channel="FTV.tw" start="20270104123000 +0000" stop="20270104130000 +0000">
     <title>美鳳有約</title>
+  </programme>
+  <programme channel="FTV.tw" start="20270104130000 +0000" stop="20270104151500 +0000">
+    <title>豆腐媽媽</title>
   </programme>
   <programme channel="FTVOne.tw" start="20261230070000 +0000" stop="20261230080000 +0000">
     <title>民視七點晨間新聞</title>
@@ -3392,14 +4231,17 @@ En Vivo</title>
   <programme channel="FTVOne.tw" start="20270104103000 +0000" stop="20270104110000 +0000">
     <title>美鳳有約</title>
   </programme>
-  <programme channel="FTVTaiwan.tw" start="20261230040000 +0000" stop="20261230050000 +0000">
-    <title>想像台灣</title>
+  <programme channel="FTVOne.tw" start="20270104110000 +0000" stop="20270104113000 +0000">
+    <title>元氣加油站</title>
   </programme>
-  <programme channel="FTVTaiwan.tw" start="20261230050000 +0000" stop="20261230060000 +0000">
-    <title>我們一家人 WE ARE TEAM TAIWAN!</title>
+  <programme channel="FTVOne.tw" start="20270104113000 +0000" stop="20270104114000 +0000">
+    <title>消費高手精選</title>
   </programme>
-  <programme channel="FTVTaiwan.tw" start="20261230060000 +0000" stop="20261230070000 +0000">
-    <title>青春異言堂</title>
+  <programme channel="FTVOne.tw" start="20270104114000 +0000" stop="20270104115000 +0000">
+    <title>元氣加油站</title>
+  </programme>
+  <programme channel="FTVOne.tw" start="20270104115000 +0000" stop="20270104135000 +0000">
+    <title>民視午間新聞</title>
   </programme>
   <programme channel="FTVTaiwan.tw" start="20261230070000 +0000" stop="20261230080000 +0000">
     <title>民視台語新聞</title>
@@ -3776,6 +4618,15 @@ En Vivo</title>
   <programme channel="FTVTaiwan.tw" start="20270104103000 +0000" stop="20270104110000 +0000">
     <title>客家歷史共下來讀</title>
   </programme>
+  <programme channel="FTVTaiwan.tw" start="20270104110000 +0000" stop="20270104120000 +0000">
+    <title>台灣心在地情</title>
+  </programme>
+  <programme channel="FTVTaiwan.tw" start="20270104120000 +0000" stop="20270104130000 +0000">
+    <title>聽!台灣在唱歌2</title>
+  </programme>
+  <programme channel="FTVTaiwan.tw" start="20270104130000 +0000" stop="20270104133000 +0000">
+    <title>哲學談淺淺地</title>
+  </programme>
   <programme channel="FoxWeather.us" start="20261230020000 +0000" stop="20261230080000 +0000">
     <title>Fox Weather @ Night</title>
   </programme>
@@ -3835,12 +4686,6 @@ En Vivo</title>
   </programme>
   <programme channel="FoxWeather.us" start="20270101053000 +0000" stop="20270101060000 +0000">
     <title>Winter Storm HQ: The Science of Snow</title>
-  </programme>
-  <programme channel="La1.es" start="20261230005500 +0000" stop="20261230050000 +0000">
-    <title>Noticias 24H</title>
-  </programme>
-  <programme channel="La1.es" start="20261230050000 +0000" stop="20261230060000 +0000">
-    <title>Noticias 24H</title>
   </programme>
   <programme channel="La1.es" start="20261230060000 +0000" stop="20261230073000 +0000">
     <title>Telediario Matinal</title>
@@ -3998,8 +4843,242 @@ En Vivo</title>
   <programme channel="La1.es" start="20270101210000 +0000" stop="20270101220000 +0000">
     <title>Cuánta guerra</title>
   </programme>
-  <programme channel="LiveNOWfromFOX.us" start="20261230030000 +0000" stop="20261230070000 +0000">
-    <title>LiveNOW from FOX</title>
+  <programme channel="La2.es" start="20261230063500 +0000" stop="20261230072500 +0000">
+    <title>Ruralitas</title>
+  </programme>
+  <programme channel="La2.es" start="20261230072500 +0000" stop="20261230081500 +0000">
+    <title>De parque en parque</title>
+  </programme>
+  <programme channel="La2.es" start="20261230081500 +0000" stop="20261230085500 +0000">
+    <title>Agrosfera</title>
+  </programme>
+  <programme channel="La2.es" start="20261230085500 +0000" stop="20261230092500 +0000">
+    <title>Rescate</title>
+  </programme>
+  <programme channel="La2.es" start="20261230092500 +0000" stop="20261230100500 +0000">
+    <title>Caminos de Sefarad: Diario de una ciclista</title>
+  </programme>
+  <programme channel="La2.es" start="20261230100500 +0000" stop="20261230103000 +0000">
+    <title>España pueblo a pueblo</title>
+  </programme>
+  <programme channel="La2.es" start="20261230103000 +0000" stop="20261230111500 +0000">
+    <title>Un país para comérselo</title>
+  </programme>
+  <programme channel="La2.es" start="20261230111500 +0000" stop="20261230123500 +0000">
+    <title>Pistoleros de Arizona</title>
+  </programme>
+  <programme channel="La2.es" start="20261230123500 +0000" stop="20261230133500 +0000">
+    <title>El cazador</title>
+  </programme>
+  <programme channel="La2.es" start="20261230133500 +0000" stop="20261230143500 +0000">
+    <title>El cazador</title>
+  </programme>
+  <programme channel="La2.es" start="20261230143500 +0000" stop="20261230152500 +0000">
+    <title>Saber y ganar</title>
+  </programme>
+  <programme channel="La2.es" start="20261230152500 +0000" stop="20261230162000 +0000">
+    <title>Escandinavia salvaje</title>
+  </programme>
+  <programme channel="La2.es" start="20261230162000 +0000" stop="20261230165000 +0000">
+    <title>Un año en la selva</title>
+  </programme>
+  <programme channel="La2.es" start="20261230165000 +0000" stop="20261230184500 +0000">
+    <title>Malas lenguas</title>
+  </programme>
+  <programme channel="La2.es" start="20261230184500 +0000" stop="20261230193000 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20261230193000 +0000" stop="20261230200500 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20261230200500 +0000" stop="20261230204500 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20261230204500 +0000" stop="20261230211500 +0000">
+    <title>Cifras y letras</title>
+  </programme>
+  <programme channel="La2.es" start="20261230211500 +0000" stop="20261230215000 +0000">
+    <title>Cifras y letras</title>
+  </programme>
+  <programme channel="La2.es" start="20261230215000 +0000" stop="20261230235000 +0000">
+    <title>Historias para no contar</title>
+  </programme>
+  <programme channel="La2.es" start="20261230235000 +0000" stop="20261231013000 +0000">
+    <title>4 latas</title>
+  </programme>
+  <programme channel="La2.es" start="20261231013000 +0000" stop="20261231020500 +0000">
+    <title>Los conciertos de Radio 3</title>
+  </programme>
+  <programme channel="La2.es" start="20261231020500 +0000" stop="20261231032000 +0000">
+    <title>As Neves</title>
+  </programme>
+  <programme channel="La2.es" start="20261231032000 +0000" stop="20261231041000 +0000">
+    <title>Un país para comérselo</title>
+  </programme>
+  <programme channel="La2.es" start="20261231041000 +0000" stop="20261231050000 +0000">
+    <title>La ruta transamazónica: entre el cielo y la tierra</title>
+  </programme>
+  <programme channel="La2.es" start="20261231050000 +0000" stop="20261231053000 +0000">
+    <title>El bosque protector</title>
+  </programme>
+  <programme channel="La2.es" start="20261231053000 +0000" stop="20261231060000 +0000">
+    <title>Raíces, de la tumba a la cuna</title>
+  </programme>
+  <programme channel="La2.es" start="20261231060000 +0000" stop="20261231063000 +0000">
+    <title>Flash Moda</title>
+  </programme>
+  <programme channel="La2.es" start="20261231063000 +0000" stop="20261231072500 +0000">
+    <title>Ruralitas</title>
+  </programme>
+  <programme channel="La2.es" start="20261231072500 +0000" stop="20261231081500 +0000">
+    <title>De parque en parque</title>
+  </programme>
+  <programme channel="La2.es" start="20261231081500 +0000" stop="20261231084500 +0000">
+    <title>Página 2</title>
+  </programme>
+  <programme channel="La2.es" start="20261231084500 +0000" stop="20261231091000 +0000">
+    <title>Rescate</title>
+  </programme>
+  <programme channel="La2.es" start="20261231091000 +0000" stop="20261231095000 +0000">
+    <title>Caminos de Sefarad: Diario de una ciclista</title>
+  </programme>
+  <programme channel="La2.es" start="20261231095000 +0000" stop="20261231102000 +0000">
+    <title>España pueblo a pueblo</title>
+  </programme>
+  <programme channel="La2.es" start="20261231102000 +0000" stop="20261231110500 +0000">
+    <title>Un país para comérselo</title>
+  </programme>
+  <programme channel="La2.es" start="20261231110500 +0000" stop="20261231123500 +0000">
+    <title>Vendo cara la piel</title>
+  </programme>
+  <programme channel="La2.es" start="20261231123500 +0000" stop="20261231133500 +0000">
+    <title>El cazador</title>
+  </programme>
+  <programme channel="La2.es" start="20261231133500 +0000" stop="20261231143500 +0000">
+    <title>El cazador</title>
+  </programme>
+  <programme channel="La2.es" start="20261231143500 +0000" stop="20261231152500 +0000">
+    <title>Saber y ganar</title>
+  </programme>
+  <programme channel="La2.es" start="20261231152500 +0000" stop="20261231161500 +0000">
+    <title>Escandinavia salvaje</title>
+  </programme>
+  <programme channel="La2.es" start="20261231161500 +0000" stop="20261231164500 +0000">
+    <title>Dos pingüinos</title>
+  </programme>
+  <programme channel="La2.es" start="20261231164500 +0000" stop="20261231184500 +0000">
+    <title>Malas lenguas</title>
+  </programme>
+  <programme channel="La2.es" start="20261231184500 +0000" stop="20261231193000 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20261231193000 +0000" stop="20261231200500 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20261231200500 +0000" stop="20261231204000 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20261231204000 +0000" stop="20261231211500 +0000">
+    <title>Cifras y letras</title>
+  </programme>
+  <programme channel="La2.es" start="20261231211500 +0000" stop="20261231214500 +0000">
+    <title>Cifras y letras</title>
+  </programme>
+  <programme channel="La2.es" start="20261231214500 +0000" stop="20261231224000 +0000">
+    <title>Planeta Tierra III</title>
+  </programme>
+  <programme channel="La2.es" start="20261231224000 +0000" stop="20261231231500 +0000">
+    <title>Especial Pre Uvas en Play 2027</title>
+  </programme>
+  <programme channel="La2.es" start="20261231231500 +0000" stop="20270101001000 +0000">
+    <title>¡Cómo nos reímos!</title>
+  </programme>
+  <programme channel="La2.es" start="20270101001000 +0000" stop="20270101010500 +0000">
+    <title>Documentos TV</title>
+  </programme>
+  <programme channel="La2.es" start="20270101010500 +0000" stop="20270101013500 +0000">
+    <title>Metrópolis</title>
+  </programme>
+  <programme channel="La2.es" start="20270101013500 +0000" stop="20270101021000 +0000">
+    <title>Los conciertos de Radio 3</title>
+  </programme>
+  <programme channel="La2.es" start="20270101021000 +0000" stop="20270101025000 +0000">
+    <title>Un país para comérselo</title>
+  </programme>
+  <programme channel="La2.es" start="20270101025000 +0000" stop="20270101034000 +0000">
+    <title>De parque en parque</title>
+  </programme>
+  <programme channel="La2.es" start="20270101034000 +0000" stop="20270101043500 +0000">
+    <title>La Antártida desde el aire</title>
+  </programme>
+  <programme channel="La2.es" start="20270101043500 +0000" stop="20270101053000 +0000">
+    <title>La intrépida reina de la noche</title>
+  </programme>
+  <programme channel="La2.es" start="20270101053000 +0000" stop="20270101054500 +0000">
+    <title>That's English</title>
+  </programme>
+  <programme channel="La2.es" start="20270101054500 +0000" stop="20270101055500 +0000">
+    <title>That's English</title>
+  </programme>
+  <programme channel="La2.es" start="20270101055500 +0000" stop="20270101064500 +0000">
+    <title>Gladiadores</title>
+  </programme>
+  <programme channel="La2.es" start="20270101064500 +0000" stop="20270101071500 +0000">
+    <title>Beatus Ille</title>
+  </programme>
+  <programme channel="La2.es" start="20270101071500 +0000" stop="20270101080000 +0000">
+    <title>Grandes diseños</title>
+  </programme>
+  <programme channel="La2.es" start="20270101080000 +0000" stop="20270101083000 +0000">
+    <title>Castillos: secretos, misterios y leyendas</title>
+  </programme>
+  <programme channel="La2.es" start="20270101083000 +0000" stop="20270101085500 +0000">
+    <title>Aquí hay trabajo</title>
+  </programme>
+  <programme channel="La2.es" start="20270101085500 +0000" stop="20270101095500 +0000">
+    <title>La aventura del saber</title>
+  </programme>
+  <programme channel="La2.es" start="20270101095500 +0000" stop="20270101100500 +0000">
+    <title>La 2 Express</title>
+  </programme>
+  <programme channel="La2.es" start="20270101100500 +0000" stop="20270101110000 +0000">
+    <title>Las Rutas de...</title>
+  </programme>
+  <programme channel="La2.es" start="20270101110000 +0000" stop="20270101123000 +0000">
+    <title>Cine</title>
+  </programme>
+  <programme channel="La2.es" start="20270101123000 +0000" stop="20270101133500 +0000">
+    <title>El cazador</title>
+  </programme>
+  <programme channel="La2.es" start="20270101133500 +0000" stop="20270101143500 +0000">
+    <title>El cazador</title>
+  </programme>
+  <programme channel="La2.es" start="20270101143500 +0000" stop="20270101152500 +0000">
+    <title>Saber y ganar</title>
+  </programme>
+  <programme channel="La2.es" start="20270101152500 +0000" stop="20270101162000 +0000">
+    <title>La vida secreta de los koalas</title>
+  </programme>
+  <programme channel="La2.es" start="20270101162000 +0000" stop="20270101165000 +0000">
+    <title>Tecnología animal</title>
+  </programme>
+  <programme channel="La2.es" start="20270101165000 +0000" stop="20270101184500 +0000">
+    <title>Malas lenguas</title>
+  </programme>
+  <programme channel="La2.es" start="20270101184500 +0000" stop="20270101194000 +0000">
+    <title>Sukha</title>
+  </programme>
+  <programme channel="La2.es" start="20270101194000 +0000" stop="20270101202500 +0000">
+    <title>Trivial Pursuit</title>
+  </programme>
+  <programme channel="La2.es" start="20270101202500 +0000" stop="20270101210000 +0000">
+    <title>Cifras y letras</title>
+  </programme>
+  <programme channel="La2.es" start="20270101210000 +0000" stop="20270101213000 +0000">
+    <title>Cifras y letras</title>
+  </programme>
+  <programme channel="La2.es" start="20270101213000 +0000" stop="20270102000000 +0000">
+    <title>Cine</title>
   </programme>
   <programme channel="LiveNOWfromFOX.us" start="20261230070000 +0000" stop="20261230110000 +0000">
     <title>LiveNOW from FOX</title>
@@ -4039,24 +5118,6 @@ En Vivo</title>
   </programme>
   <programme channel="LiveNOWfromFOX.us" start="20270101030000 +0000" stop="20270101070000 +0000">
     <title>New Years NOW 2027</title>
-  </programme>
-  <programme channel="MilenioTelevision.mx" start="20261230044500 +0000" stop="20261230050000 +0000">
-    <title>Bote Pronto con Carlos Puig</title>
-  </programme>
-  <programme channel="MilenioTelevision.mx" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title>Noticias con Paola Barquet</title>
-  </programme>
-  <programme channel="MilenioTelevision.mx" start="20261230053000 +0000" stop="20261230054500 +0000">
-    <title>La afición</title>
-  </programme>
-  <programme channel="MilenioTelevision.mx" start="20261230054500 +0000" stop="20261230060000 +0000">
-    <title>El asalto a la razón</title>
-  </programme>
-  <programme channel="MilenioTelevision.mx" start="20261230060000 +0000" stop="20261230064500 +0000">
-    <title>Noticias Alejandro Domínuez</title>
-  </programme>
-  <programme channel="MilenioTelevision.mx" start="20261230064500 +0000" stop="20261230070000 +0000">
-    <title>Bote Pronto con Carlos Puig</title>
   </programme>
   <programme channel="MilenioTelevision.mx" start="20261230070000 +0000" stop="20261230074500 +0000">
     <title>Milenio noticias</title>
@@ -4388,18 +5449,6 @@ En Vivo</title>
   <programme channel="MilenioTelevision.mx" start="20270102054500 +0000" stop="20270102060000 +0000">
     <title>El asalto a la razón</title>
   </programme>
-  <programme channel="NBCNewsNOW.us" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title>NBC Nightly News with Tom Llamas</title>
-  </programme>
-  <programme channel="NBCNewsNOW.us" start="20261230050000 +0000" stop="20261230060000 +0000">
-    <title>Top Story with Tom Llamas</title>
-  </programme>
-  <programme channel="NBCNewsNOW.us" start="20261230060000 +0000" stop="20261230063000 +0000">
-    <title>NBC Nightly News with Tom Llamas</title>
-  </programme>
-  <programme channel="NBCNewsNOW.us" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title>NBC Nightly News with Tom Llamas</title>
-  </programme>
   <programme channel="NBCNewsNOW.us" start="20261230070000 +0000" stop="20261230090000 +0000">
     <title>Dateline</title>
   </programme>
@@ -4729,12 +5778,6 @@ En Vivo</title>
   </programme>
   <programme channel="NBCNewsNOW.us" start="20270103220000 +0000" stop="20270104000000 +0000">
     <title>Dateline</title>
-  </programme>
-  <programme channel="NTN24.co" start="20261230040000 +0000" stop="20261230050000 +0000">
-    <title>La noche</title>
-  </programme>
-  <programme channel="NTN24.co" start="20261230050000 +0000" stop="20261230060000 +0000">
-    <title>El informativo</title>
   </programme>
   <programme channel="NTN24.co" start="20261230060000 +0000" stop="20261230080000 +0000">
     <title>Club de prensa</title>
@@ -5200,21 +6243,6 @@ En Vivo</title>
   </programme>
   <programme channel="One31.th" start="20270103153500 +0000" stop="20270103154000 +0000">
     <title>Slot promote พิเศษ</title>
-  </programme>
-  <programme channel="SenalColombia.co" start="20261230043000 +0000" stop="20261230050000 +0000">
-    <title>Músicas para salvar el mundo</title>
-  </programme>
-  <programme channel="SenalColombia.co" start="20261230050000 +0000" stop="20261230053000 +0000">
-    <title>Renacer</title>
-  </programme>
-  <programme channel="SenalColombia.co" start="20261230053000 +0000" stop="20261230060000 +0000">
-    <title>Denominación de origen</title>
-  </programme>
-  <programme channel="SenalColombia.co" start="20261230060000 +0000" stop="20261230063000 +0000">
-    <title>Gente del común fuera de lo común</title>
-  </programme>
-  <programme channel="SenalColombia.co" start="20261230063000 +0000" stop="20261230070000 +0000">
-    <title>Colombia desde Adentro</title>
   </programme>
   <programme channel="SenalColombia.co" start="20261230070000 +0000" stop="20261230073000 +0000">
     <title>Danza Colombia Trayecto Río Magdalena</title>
@@ -5768,18 +6796,6 @@ En Vivo</title>
   <programme channel="SkaiTV.gr" start="20270101134000 +0000" stop="20270101143000 +0000">
     <title>Happy Traveller</title>
   </programme>
-  <programme channel="TNN16.th" start="20261230043000 +0000" stop="20261230063000 +0000">
-    <title>TNN ข่าวเที่ยง</title>
-  </programme>
-  <programme channel="TNN16.th" start="20261230063000 +0000" stop="20261230063200 +0000">
-    <title>TNN บิซนิวส์</title>
-  </programme>
-  <programme channel="TNN16.th" start="20261230063200 +0000" stop="20261230070000 +0000">
-    <title>คนชนข่าว</title>
-  </programme>
-  <programme channel="TNN16.th" start="20261230070000 +0000" stop="20261230070500 +0000">
-    <title>TNN ข่าวต้นชั่วโมง</title>
-  </programme>
   <programme channel="TNN16.th" start="20261230070500 +0000" stop="20261230073000 +0000">
     <title>เศรษฐกิจอินไซต์</title>
   </programme>
@@ -6287,11 +7303,14 @@ En Vivo</title>
   <programme channel="TNN16.th" start="20270104100000 +0000" stop="20270104110000 +0000">
     <title>TNN รู้ทันลงทุน</title>
   </programme>
-  <programme channel="ThairathTV.th" start="20261230040000 +0000" stop="20261230062800 +0000">
-    <title>ข่าวเที่ยงไทยรัฐ</title>
+  <programme channel="TNN16.th" start="20270104110000 +0000" stop="20270104125700 +0000">
+    <title>TNN ข่าวค่ำ</title>
   </programme>
-  <programme channel="ThairathTV.th" start="20261230062800 +0000" stop="20261230063000 +0000">
-    <title>Express News</title>
+  <programme channel="TNN16.th" start="20270104125700 +0000" stop="20270104130500 +0000">
+    <title>TNN เทครีพอตส์</title>
+  </programme>
+  <programme channel="TNN16.th" start="20270104130500 +0000" stop="20270104133000 +0000">
+    <title>ข่าวในพระราชสำนัก</title>
   </programme>
   <programme channel="ThairathTV.th" start="20261230063000 +0000" stop="20261230072800 +0000">
     <title>บันเทิงไทยรัฐ</title>
@@ -6493,12 +7512,6 @@ En Vivo</title>
   </programme>
   <programme channel="ThairathTV.th" start="20270101163000 +0000" stop="20270101163500 +0000">
     <title>หั่นราคา ท้าช็อป</title>
-  </programme>
-  <programme channel="WorkpointTV.th" start="20261230045000 +0000" stop="20261230060000 +0000">
-    <title>ซูเปอร์ 100 รีรัน</title>
-  </programme>
-  <programme channel="WorkpointTV.th" start="20261230060000 +0000" stop="20261230064500 +0000">
-    <title>เคลียร์ชัดชัด</title>
   </programme>
   <programme channel="WorkpointTV.th" start="20261230064500 +0000" stop="20261230074500 +0000">
     <title>เพชรตัดเพชร รวมดาว รีรัน</title>
