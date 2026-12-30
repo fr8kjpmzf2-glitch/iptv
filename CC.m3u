@@ -3,6 +3,8 @@
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 #EXTINF:-1 tvg-id="24Horas.es" tvg-chno="7" tvg-name="Canal 24 Horas [CC]" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="西班牙语 · Español",Canal 24 Horas [CC]
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-id="SenalColombia.co" tvg-chno="14" tvg-name="Señal Colombia · 哥伦比亚 [CC]" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="西班牙语 · Español",Señal Colombia · 哥伦比亚 [CC]
+https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us" tvg-chno="16" tvg-name="CBS News 24/7 [CC]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="英语 · 美国",CBS News 24/7 [CC]
 https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-chno="17" tvg-name="NBC News NOW [CC]" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="英语 · 美国",NBC News NOW [CC]
