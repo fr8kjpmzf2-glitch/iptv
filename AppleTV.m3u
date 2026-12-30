@@ -1,25 +1,65 @@
-#EXTM3U
-#EXTINF:-1 tvg-name="ERT News" group-title="希腊语 · Ελληνικά",ERT News
+#EXTM3U url-tvg="https://raw.githubusercontent.com/fr8kjpmzf2-glitch/iptv/main/guide.xml"
+#EXTINF:-1 tvg-id="ERTNews.gr" tvg-chno="1" tvg-name="ERT News" tvg-logo="https://i.imgur.com/HXbsPfB.png" group-title="希腊语 · Ελληνικά",ERT News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 tvg-name="ERT Cosmos (ERT World)" group-title="希腊语 · Ελληνικά",ERT Cosmos (ERT World)
+#EXTINF:-1 tvg-id="ERTCosmos.gr" tvg-chno="2" tvg-name="ERT Cosmos (ERT World)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png" group-title="希腊语 · Ελληνικά",ERT Cosmos (ERT World)
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
-#EXTINF:-1 tvg-name="ΣΚΑΪ" group-title="希腊语 · Ελληνικά",ΣΚΑΪ
+#EXTINF:-1 tvg-id="SkaiTV.gr" tvg-chno="3" tvg-name="ΣΚΑΪ" tvg-logo="https://i.imgur.com/mrKRFnf.png" group-title="希腊语 · Ελληνικά",ΣΚΑΪ
 https://skai-live.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 tvg-name="Alpha TV" group-title="希腊语 · Ελληνικά",Alpha TV
+#EXTINF:-1 tvg-id="AlphaTV.gr" tvg-chno="4" tvg-name="Alpha TV" tvg-logo="https://i.imgur.com/6twzd38.png" group-title="希腊语 · Ελληνικά",Alpha TV
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
-#EXTINF:-1 tvg-name="La 1" group-title="西班牙语 · Español",La 1
+#EXTINF:-1 tvg-id="La1.es" tvg-chno="5" tvg-name="La 1" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="西班牙语 · Español",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-#EXTINF:-1 tvg-name="Canal 24 Horas" group-title="西班牙语 · Español",Canal 24 Horas
+#EXTINF:-1 tvg-id="24Horas.es" tvg-chno="6" tvg-name="Canal 24 Horas" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="西班牙语 · Español",Canal 24 Horas
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
-#EXTINF:-1 tvg-name="BBC News" group-title="英语 · English",BBC News
+#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-chno="7" tvg-name="Canal Once · 墨西哥" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="西班牙语 · Español",Canal Once · 墨西哥
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal22Nacional.mx" tvg-chno="8" tvg-name="Canal 22 · 墨西哥" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="西班牙语 · Español",Canal 22 · 墨西哥
+https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MilenioTelevision.mx" tvg-chno="9" tvg-name="Milenio TV · 墨西哥" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="西班牙语 · Español",Milenio TV · 墨西哥
+https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
+#EXTINF:-1 tvg-id="ElTrece.ar" tvg-chno="10" tvg-name="eltrece · 阿根廷" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="西班牙语 · Español",eltrece · 阿根廷
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-chno="11" tvg-name="Canal 26 · 阿根廷" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="西班牙语 · Español",Canal 26 · 阿根廷
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-id="T13Radio.cl" tvg-chno="12" tvg-name="T13 Radio · 智利" group-title="西班牙语 · Español",T13 Radio · 智利
+https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SenalColombia.co" tvg-chno="13" tvg-name="Señal Colombia · 哥伦比亚" tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="西班牙语 · Español",Señal Colombia · 哥伦比亚
+https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NTN24.co" tvg-chno="14" tvg-name="NTN24 · 哥伦比亚" tvg-logo="https://i.imgur.com/UoKmSAP.png" group-title="西班牙语 · Español",NTN24 · 哥伦比亚
+https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-chno="15" tvg-name="BBC News" tvg-logo="https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540" group-title="英语 · English",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
-#EXTINF:-1 tvg-name="Bloomberg" group-title="英语 · English",Bloomberg
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-chno="16" tvg-name="Bloomberg" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="英语 · English",Bloomberg
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-name="Al Jazeera English" group-title="英语 · English",Al Jazeera English
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa" tvg-chno="17" tvg-logo="https://upload.wikimedia.org/wikipedia/ms/thumb/f/f2/Aljazeera_eng.svg/500px-Aljazeera_eng.svg.png" tvg-name="Al Jazeera English" group-title="英语 · English",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-name="民视无线台" group-title="台语／华语",民视无线台
+#EXTINF:-1 tvg-id="SkyNews.uk" tvg-chno="18" tvg-name="Sky News · 英国" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="英语 · English",Sky News · 英国
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-chno="19" tvg-name="NBC News NOW · 美国" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="英语 · English",NBC News NOW · 美国
+https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
+#EXTINF:-1 tvg-id="ABCNews.au" tvg-chno="20" tvg-name="ABC News · 澳大利亚" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="英语 · English",ABC News · 澳大利亚
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="CNA.sg" tvg-chno="21" tvg-name="CNA · 新加坡" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="英语 · English",CNA · 新加坡
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr" tvg-chno="22" tvg-name="France 24 English" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" group-title="英语 · English",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-chno="23" tvg-name="NHK WORLD-JAPAN" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="英语 · English",NHK WORLD-JAPAN
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="FTV.tw" tvg-chno="24" tvg-name="民视无线台" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="台语／华语",民视无线台
 https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
-#EXTINF:-1 tvg-name="民视第一台" group-title="台语／华语",民视第一台
+#EXTINF:-1 tvg-id="FTVOne.tw" tvg-chno="25" tvg-name="民视第一台" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="台语／华语",民视第一台
 https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
-#EXTINF:-1 tvg-name="民视台湾台" group-title="台语／华语",民视台湾台
+#EXTINF:-1 tvg-id="FTVTaiwan.tw" tvg-chno="26" tvg-name="民视台湾台" tvg-logo="https://i.imgur.com/p108I5g.png" group-title="台语／华语",民视台湾台
 https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="DLTV10.th" tvg-chno="27" tvg-name="DLTV 10 · 幼儿教育" tvg-logo="https://i.imgur.com/TgN81Zr.png" group-title="泰语 · ไทย",DLTV 10 · 幼儿教育
+https://cdn-live.dltv.ac.th/dltv10.m3u8
+#EXTINF:-1 tvg-id="DLTV1.th" tvg-chno="28" tvg-name="DLTV 1 · 小学一年级" tvg-logo="https://i.imgur.com/nLzdGeX.png" group-title="泰语 · ไทย",DLTV 1 · 小学一年级
+https://cdn-live.dltv.ac.th/dltv01.m3u8
+#EXTINF:-1 tvg-id="DLTV2.th" tvg-chno="29" tvg-name="DLTV 2 · 小学二年级" tvg-logo="https://i.imgur.com/lDBSTfE.png" group-title="泰语 · ไทย",DLTV 2 · 小学二年级
+https://cdn-live.dltv.ac.th/dltv02.m3u8
+#EXTINF:-1 tvg-id="ThaiPBS.th" tvg-chno="30" tvg-name="Thai PBS" tvg-logo="https://i.imgur.com/CwalZjr.png" group-title="泰语 · ไทย",Thai PBS
+https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MCOTHD.th" tvg-chno="31" tvg-name="9 MCOT HD" tvg-logo="https://i.imgur.com/ejPxGmU.png" group-title="泰语 · ไทย",9 MCOT HD
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NBT2HD.th" tvg-chno="32" tvg-name="NBT 2HD" tvg-logo="https://i.imgur.com/IJh6SHb.png" group-title="泰语 · ไทย",NBT 2HD
+https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
