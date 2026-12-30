@@ -1,4 +1,4 @@
-"""Build a compact XMLTV guide from EPGShare and epg.pw schedules."""
+"""Build a compact XMLTV guide from EPGShare, FreeEPG and epg.pw schedules."""
 from datetime import datetime, timezone, timedelta
 import gzip, io, os, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -6,12 +6,14 @@ from concurrent.futures import ThreadPoolExecutor
 
 sources = {
  'GR': {'ΕΡΤ.NEWS.HD.gr':'ERTNews.gr','ERT.COSMOS.gr':'ERTCosmos.gr','ΣΚΑΪ.ΗD.gr':'SkaiTV.gr','ALPHA.HD.gr':'AlphaTV.gr'},
- 'ES': {'La.1.es':'La1.es','Canal.24.horas.es':'24Horas.es','Al.Jazeera.English.es':'AlJazeeraEnglish.qa'},
+ 'ES': {'La.1.es':'La1.es','Canal.24.horas.es':'24Horas.es'},
  'MX': {'Canal.11.de.México.mx':'CanalOnce.mx','Canal.22.de.México.mx':'Canal22Nacional.mx','Canal.Milenio.TV.mx':'MilenioTelevision.mx'},
  'AR': {'Canal.Señal.Colombia.ar':'SenalColombia.co','Canal.13.de.Argentina.(El.Trece).ar':'ElTrece.ar'},
  'CO': {'NTN24.co':'NTN24.co'},
- 'AU': {'ABCNewsSydney.au':'ABCNews.au','NBCNEWSNOW.au':'NBCNewsNOW.us','NHKWorld-Japan.au':'NHKWorldJapan.jp'},
- 'SG': {'CNA.(HD).sg':'CNA.sg','France.24.(English).sg':'France24.fr','BBC.News.sg':'BBCNews.uk','Sky.News.HD.sg':'SkyNews.uk'},
+ 'AU': {'NBCNEWSNOW.au':'NBCNewsNOW.us'},
+ 'US2': {'CBS.News.National.Stream.us2':'CBSNews247.us','Bloomberg.Business.Television.us2':'BloombergTV.us'},
+ 'freeth': {'ONE.th':'One31.th','TNN24.th':'TNN16.th','TRATH.th':'ThairathTV.th','WORKPOINT.th':'WorkpointTV.th','AMARIN.th':'AmarinTV.th'},
+ 'freear': {'Canal26.ar':'Canal26.ar'},
  'TW': {'456503':'FTV.tw','456642':'FTVOne.tw','456643':'FTVTaiwan.tw'},
 }
 now = datetime.now(timezone.utc)
@@ -20,10 +22,12 @@ def parse(t):
 def get(country):
     url = ('https://epg.pw/xmltv/epg_TW.xml.gz' if country=='TW' else
            f'https://epgshare01.online/epgshare01/epg_ripper_{country}1.xml.gz')
+    if country=='US2': url='https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz'
+    if country.startswith('free'): url=f'https://free-epg.de/api/epg/{country[4:]}.xml.gz'
     data = (Path(country+'.gz').read_bytes() if os.getenv('LOCAL_GUIDES') else
             subprocess.check_output(['curl','-fsSL','--max-time','90','--retry','2',url]))
     items = {}
-    with gzip.open(io.BytesIO(data)) as xml:
+    with (gzip.open(io.BytesIO(data)) if data.startswith(b'\x1f\x8b') else io.BytesIO(data)) as xml:
         for _, e in ET.iterparse(xml):
             if e.tag!='programme': continue
             cid = sources[country].get(e.get('channel'))
@@ -39,7 +43,7 @@ with ThreadPoolExecutor(4) as pool:
     for k,job in jobs.items():
         try: items.update(job.result())
         except Exception as exc: print(k,exc)
-root = ET.Element('tv',{'generator-info-name':'AppleTV guide / EPGShare / epg.pw'})
+root = ET.Element('tv',{'generator-info-name':'AppleTV guide / EPGShare / FreeEPG / epg.pw'})
 fmt='%Y%m%d%H%M%S +0000'
 def stamp(t): return t.astimezone(timezone.utc).strftime(fmt)
 active = {cid for (cid,start),(stop,name) in items.items() if stop>now}
