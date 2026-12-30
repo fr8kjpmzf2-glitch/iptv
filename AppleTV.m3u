@@ -54,7 +54,7 @@ https://thaipbs-live.cdn.byteark.com/live/playlist_360p/index.m3u8
 #EXTINF:-1 tvg-id="MCOTHD.th" tvg-chno="27" tvg-name="9 MCOT HD" tvg-logo="https://i.imgur.com/ejPxGmU.png" group-title="泰语 · ไทย",9 MCOT HD
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/chunklist_b500000.m3u8
 #EXTINF:-1 tvg-id="NBT2HD.th" tvg-chno="28" tvg-name="NBT 2HD" tvg-logo="https://i.imgur.com/IJh6SHb.png" group-title="泰语 · ไทย",NBT 2HD
-https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/chunklist_b978000.m3u8
+https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TopNews.th" tvg-chno="29" tvg-name="TOP NEWS · 新闻" tvg-logo="https://i.imgur.com/tRFnV9M.png" group-title="泰语 · ไทย",TOP NEWS · 新闻
 https://live.topnews.co.th/hls/topnews_a_480.m3u8
 #EXTINF:-1 tvg-id="Channel5.th" tvg-chno="30" tvg-name="TV5 HD · 新闻与时事" tvg-logo="https://i.imgur.com/wOIaqg7.png" group-title="泰语 · ไทย",TV5 HD · 新闻与时事
