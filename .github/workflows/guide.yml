@@ -1,0 +1,26 @@
+name: Refresh TV guide
+on:
+  schedule:
+    - cron: '21 9 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['guide.py', '.github/workflows/guide.yml']
+permissions:
+  contents: write
+concurrency: tv-guide
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 guide.py
+      - name: Publish XMLTV if changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add guide.xml
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh XMLTV programme times'
+          git pull --rebase origin main
+          git push origin HEAD:main
